@@ -1,4 +1,4 @@
-import{L as e}from"./index-Dv2bM-uT.js";import{i as t,n,r,t as i}from"./fogFragment-D1iWnU2I.js";var a=`colorPixelShader`,o=`#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)
+import{L as e}from"./index-CQ-0fq11.js";import{i as t,n,r,t as i}from"./fogFragment-DMXdmb4N.js";var a=`colorPixelShader`,o=`#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)
 #define VERTEXCOLOR
 varying vec4 vColor;
 #else

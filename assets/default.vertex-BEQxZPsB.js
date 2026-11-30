@@ -1,4 +1,4 @@
-import{L as e}from"./index-Dv2bM-uT.js";import{a as t,i as ee,n as te,r as ne,t as re}from"./logDepthDeclaration-DYSxyLke.js";import{t as n}from"./helperFunctions-CKeTICuT.js";import{a as ie,c as ae,d as oe,i as r,l as i,n as a,o,r as s,s as c,t as se,u as ce}from"./vertexColorMixing-BgXQSaQE.js";var l=`uvAttributeDeclaration`,u=`#if defined(UV{X}) && !defined(USE_VERTEX_PULLING)
+import{L as e}from"./index-CQ-0fq11.js";import{a as t,i as ee,n as te,r as ne,t as re}from"./logDepthDeclaration-CSvJDd34.js";import{t as n}from"./helperFunctions-DSFXSf2L.js";import{a as ie,c as ae,d as oe,i as r,l as i,n as a,o,r as s,s as c,t as se,u as ce}from"./vertexColorMixing-BjEMvB7k.js";var l=`uvAttributeDeclaration`,u=`#if defined(UV{X}) && !defined(USE_VERTEX_PULLING)
 attribute uv{X}: vec2f;
 #endif
 `;e.IncludesShadersStoreWGSL[l]||(e.IncludesShadersStoreWGSL[l]=u);var le={name:l,shader:u},d=`prePassVertexDeclaration`,f=`#ifdef PREPASS

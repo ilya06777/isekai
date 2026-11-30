@@ -1,4 +1,4 @@
-import{L as e}from"./index-Dv2bM-uT.js";import{a as t,i as ee,n as te,r as ne,t as re}from"./logDepthDeclaration-DoudLIwt.js";import{t as ie}from"./helperFunctions-ACxBcOk7.js";import{i as ae,n as oe,r as se,t as ce}from"./fogFragment-D1iWnU2I.js";var n=`decalFragmentDeclaration`,r=`#ifdef DECAL
+import{L as e}from"./index-CQ-0fq11.js";import{a as t,i as ee,n as te,r as ne,t as re}from"./logDepthDeclaration-C8yzLivk.js";import{t as ie}from"./helperFunctions-BlfuGBaK.js";import{i as ae,n as oe,r as se,t as ce}from"./fogFragment-DMXdmb4N.js";var n=`decalFragmentDeclaration`,r=`#ifdef DECAL
 uniform vec4 vDecalInfos;
 #endif
 `;e.IncludesShadersStore[n]||(e.IncludesShadersStore[n]=r);var le={name:n,shader:r},i=`defaultFragmentDeclaration`,a=`uniform vec4 vEyePosition;uniform vec4 vDiffuseColor;uniform vec4 vSpecularColor;uniform vec3 vEmissiveColor;uniform vec3 vAmbientColor;uniform float visibility;

@@ -1,4 +1,4 @@
-import{L as e}from"./index-Dv2bM-uT.js";import{a as t,c as n,d as r,i,l as a,n as o,o as s,r as c,s as l,t as u,u as d}from"./vertexColorMixing-JIt5TgqK.js";var f=`colorVertexShader`,p=`attribute vec3 position;
+import{L as e}from"./index-CQ-0fq11.js";import{a as t,c as n,d as r,i,l as a,n as o,o as s,r as c,s as l,t as u,u as d}from"./vertexColorMixing-BA6q_7f_.js";var f=`colorVertexShader`,p=`attribute vec3 position;
 #ifdef VERTEXCOLOR
 attribute vec4 color;
 #endif

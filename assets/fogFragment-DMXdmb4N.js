@@ -1,4 +1,4 @@
-import{L as e}from"./index-Dv2bM-uT.js";var t=`clipPlaneFragmentDeclaration`,n=`#ifdef CLIPPLANE
+import{L as e}from"./index-CQ-0fq11.js";var t=`clipPlaneFragmentDeclaration`,n=`#ifdef CLIPPLANE
 varying float fClipDistance;
 #endif
 #ifdef CLIPPLANE2
