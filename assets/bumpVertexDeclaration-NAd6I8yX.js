@@ -1,6 +1,0 @@
-import{gn as e}from"./index-C5FMYREu.js";var t=`bumpVertexDeclaration`,n=`#if defined(BUMP) || defined(BENTNORMAL) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)
-#if defined(TANGENT) && defined(NORMAL) 
-varying vTBN0: vec3f;varying vTBN1: vec3f;varying vTBN2: vec3f;
-#endif
-#endif
-`;e.IncludesShadersStoreWGSL[t]||(e.IncludesShadersStoreWGSL[t]=n);var r={name:t,shader:n};export{r as t};
