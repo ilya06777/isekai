@@ -1,0 +1,17 @@
+{
+ "_comment": "Картинка героя 512x768, прозрачный фон, один ракурс: слои кладутся друг на друга без якорей. Порядок: body, затем weapon[вид], затем shield (с двуручным оружием щита нет).",
+ "size": [
+  512,
+  768
+ ],
+ "body": "body.png",
+ "shield": "shield.png",
+ "weapon": {
+  "sword": "w_sword.png",
+  "mace": "w_mace.png",
+  "spear": "w_spear.png",
+  "greatsword": "w_greatsword.png",
+  "hammer": "w_hammer.png",
+  "twin": "w_twin.png"
+ }
+}
