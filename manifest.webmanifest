@@ -1,8 +1,8 @@
 {
   "name": "Zero Reborn",
   "short_name": "Zero Reborn",
-  "description": "Игра про выживание против толп",
-  "lang": "ru",
+  "description": "A horde survival roguelite. Build an overpowered hero from dozens of skills. Free in your browser.",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "id": "./",
