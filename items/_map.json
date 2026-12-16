@@ -37,5 +37,12 @@
  "t_scroll_c": "t_scroll_c.png",
  "t_amulet_r": "t_amulet_r.png",
  "t_flask_r": "t_flask_r.png",
- "t_fang_e": "t_fang_e.png"
+ "t_fang_e": "t_fang_e.png",
+ "t_giant_c": "t_giant_c.png",
+ "t_giant_r": "t_giant_r.png",
+ "t_whistle_c": "t_whistle_c.png",
+ "t_whistle_r": "t_whistle_r.png",
+ "w_sword_fire_r": "w_sword_fire_r.png",
+ "w_sword_ice_r": "w_sword_ice_r.png",
+ "w_sword_poison_r": "w_sword_poison_r.png"
 }
