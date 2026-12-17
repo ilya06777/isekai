@@ -13,5 +13,6 @@
   "greatsword": "w_greatsword.png",
   "hammer": "w_hammer.png",
   "twin": "w_twin.png"
- }
+ },
+ "_outfits": "Тело в надетом, оружие со стихией и щит снимаются с настоящей модели при открытии экрана (render/heroPortrait.ts); здесь остаётся запасной вид: body.png, слои оружия и щит."
 }
