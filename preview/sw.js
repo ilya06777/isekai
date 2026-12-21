@@ -1,0 +1,1 @@
+(function(){var e=e=>`isekai|${new URL(e).pathname}|`,t=(t,n)=>t.filter(t=>t.startsWith(e(n)));self.addEventListener(`install`,e=>e.waitUntil(self.skipWaiting())),self.addEventListener(`activate`,e=>{let n=self.registration.scope,r=caches.keys().then(e=>Promise.all(t(e,n).map(e=>caches.delete(e))));e.waitUntil(r.catch(()=>void 0).then(()=>self.registration.unregister()))})})();
