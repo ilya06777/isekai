@@ -5,6 +5,9 @@
   768
  ],
  "body": "body.png",
+  "body_bare": "body_bare.png",
+  "body_f": "body_f.png",
+  "body_f_bare": "body_f_bare.png",
  "shield": "shield.png",
  "weapon": {
   "sword": "w_sword.png",
