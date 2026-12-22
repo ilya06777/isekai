@@ -1,0 +1,26 @@
+{
+  "ranger": {
+    "file": "ranger.png",
+    "corner": "#4cc24a"
+  },
+  "highland": {
+    "file": "highland.png",
+    "corner": "#b98250"
+  },
+  "knight": {
+    "file": "knight.png",
+    "corner": "#e5384f"
+  },
+  "phoenix": {
+    "file": "phoenix.png",
+    "corner": "#ff9a1f"
+  },
+  "frost": {
+    "file": "frost.png",
+    "corner": "#3fe0e6"
+  },
+  "dark": {
+    "file": "dark.png",
+    "corner": "#8a3cff"
+  }
+}
