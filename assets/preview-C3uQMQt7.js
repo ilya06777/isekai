@@ -1,0 +1,1 @@
+import{n as e,t}from"./originView-Daf1xJWt.js";import{f as n,m as r}from"./plan-CmMilqaw.js";function i(i){if(i===`summon`)return void new t().show(r(!1));let a=n(i);a&&new e().play(a)}export{i as showPreview};
