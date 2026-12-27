@@ -1,0 +1,1 @@
+var e={stance:{id:`stance`,from:`throne_crypt`,teeth:2,grow:[`old_graveyard_p2`,`archer_hall_p2`,`bone_pit_p2`,`throne_crypt_p2`],still:1.2,guard:.35,hit:1.8,radius:2.5,range:9,near:4,crowd:3,pin:1.5,fall:.45,gap:.07}};export{e as t};

@@ -1,0 +1,1 @@
+import{g as e,m as t,v as n}from"./plan-B_4mpqlT.js";import{n as r,t as i}from"./originView-BvMRSq0a.js";function a(a){if(a===`summon`)return void new i().show(e(!1));let o=t(a,n());o&&new r().play(o)}export{a as showPreview};
