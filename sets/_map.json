@@ -22,5 +22,13 @@
   "dark": {
     "file": "dark.png",
     "corner": "#8a3cff"
+  },
+  "thorn": {
+    "file": "thorn.png",
+    "corner": "#f1dfb4"
+  },
+  "stag": {
+    "file": "stag.png",
+    "corner": "#6fb3a8"
   }
 }
