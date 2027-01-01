@@ -1,0 +1,1 @@
+import{n as e}from"./crownModel-DlVpTdN3.js";import{n as t,t as n}from"./originView-DHKijZyO.js";import{g as r,m as i}from"./plan-zDaz2Joo.js";function a(a){if(a===`summon`)return void new n().show(r(!1));let o=i(a,e());o&&new t().play(o)}export{a as showPreview};
